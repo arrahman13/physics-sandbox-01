@@ -12,7 +12,7 @@ static files — no network requests, no CDN, no build step.
 
 ## Play
 
-Open `index.html` in any modern browser. The world is already alive: a
+Open `game/index.html` in any modern browser. The world is already alive: a
 tower, a swinging wrecking ball, a rocket car and a domino row.
 
 - **Mouse:** click to spawn the selected tool · drag to grab and fling bodies
@@ -22,7 +22,7 @@ tower, a swinging wrecking ball, a rocket car and a domino row.
 
 ## Engine
 
-Vanilla JavaScript, written from scratch (`game.js`): verlet
+Vanilla JavaScript, written from scratch (`game/game.js`): verlet
 position-based dynamics — point masses + distance constraints, 2 substeps ×
 10 solver iterations per frame, spatial-hash collision, ground friction,
 motorised wheels, rocket thrust with fuel, TNT explosions with screen shake,
@@ -34,18 +34,17 @@ Rendered from the real game with headless Chromium (1280×720):
 
 | Shot | Scene |
 | --- | --- |
-| `screenshots/hero-playground.png` | Playground — everything moving at once |
-| `screenshots/tower-collapse.png` | Tower Smash — wrecking ball mid-collapse |
-| `screenshots/rocket-car.png` | Rocket Car — airborne over the ramp |
-| `screenshots/domino-rally.png` | Domino Rally — chain reaction rolling |
-| `screenshots/bridge-test.png` | Bridge Test — 10-ton ball hits the bridge |
+| `screenshots/1-hero-playground.png` | Playground — everything moving at once |
+| `screenshots/2-tower-collapse.png` | Tower Smash — wrecking ball mid-collapse |
+| `screenshots/3-rocket-car.png` | Rocket Car — airborne over the ramp |
+| `screenshots/4-domino-rally.png` | Domino Rally — chain reaction rolling |
 
 ## Files
 
-- `index.html` — page, toolbar, HUD (entrypoint)
-- `game.js` — the physics engine + game (single file, zero dependencies)
+- `game/index.html` — page, toolbar, HUD (entrypoint)
+- `game/game.js` — the physics engine + game (single file, zero dependencies)
 - `dossier.md` — engine, controls, scenes, verification notes
-- `screenshots/` — 5 proof screenshots from headless Chromium
+- `screenshots/` — 4 proof screenshots from headless Chromium
 
 ## License
 

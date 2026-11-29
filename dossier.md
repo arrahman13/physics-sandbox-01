@@ -3,10 +3,10 @@
 ## What it is
 A complete, original 2D physics sandbox game that runs fully offline in a
 desktop browser from static files (no network requests, no CDN, no build
-step). Open `index.html` and the world is already alive: a tower, a swinging
+step). Open `game/index.html` and the world is already alive: a tower, a swinging
 wrecking ball, a rocket car and a domino row, all moving under real physics.
 
-## The engine (written from scratch, `game.js`)
+## The engine (written from scratch, `game/game.js`)
 - **Verlet position-based dynamics**: every body is a set of point masses
   joined by distance constraints. Boxes = 4 corners + 2 diagonals, beams =
   thin boxes, wheels = hub + 8 rim points + spokes, cars = chassis + 2
@@ -47,11 +47,10 @@ headless mode, so captures use a deterministic mode built into the game:
 synchronously and renders once. Live (non-freeze) mode was also verified
 separately: 3 s of real play, keyboard tool switch + mouse spawn + pause,
 0 errors.
-- `screenshots/hero-playground.png` — playground at 25 frames (0.42 s)
-- `screenshots/tower-collapse.png` — tower scene at 40 frames (0.67 s)
-- `screenshots/rocket-car.png` — car scene at 55 frames (0.92 s)
-- `screenshots/domino-rally.png` — domino scene at 45 frames (0.75 s)
-- `screenshots/bridge-test.png` — bridge scene at 36 frames (0.60 s)
+- `screenshots/1-hero-playground.png` — playground at 25 frames (0.42 s)
+- `screenshots/2-tower-collapse.png` — tower scene at 40 frames (0.67 s)
+- `screenshots/3-rocket-car.png` — car scene at 55 frames (0.92 s)
+- `screenshots/4-domino-rally.png` — domino scene at 45 frames (0.75 s)
 
 ## Bugs found and fixed during verification (all caught on screenshots)
 - Towers pancaked by themselves: floor spacing was 46 px for 44 px boxes
